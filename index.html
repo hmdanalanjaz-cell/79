@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيانة الأجهزة المنزلية - خدمات متخصصة</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🔧 صيانة الأجهزة المنزلية</div>
+            <ul class="nav-menu">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">الخدمات</a></li>
+                <li><a href="#about">عن الشركة</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>صيانة الأجهزة المنزلية المحترفة</h1>
+            <p>خدمات صيانة عالية الجودة لجميع أنواع الأجهزة المنزلية</p>
+            <button class="cta-button" onclick="scrollToContact()">تواصل معنا الآن</button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2>خدماتنا</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">❄️</div>
+                <h3>تكييف الهواء</h3>
+                <p>صيانة وإصلاح أجهزة التكييف من جميع الأنواع بما فيها الوحدات المنفصلة (الإسبليت) والنوافذ والمركزي</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🧊</div>
+                <h3>الثلاجات</h3>
+                <p>إصلاح وصيانة الثلاجات بجميع أنواعها وحل مشاكل التبريد والتسريب والتجميد</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🍳</div>
+                <h3>الأفران</h3>
+                <p>صيانة وإصلاح الأفران الكهربائية والغاز وجميع أعطالها الشائعة</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🧺</div>
+                <h3>غسالات الملابس</h3>
+                <p>إصلاح غسالات الملابس الأمامية والعلوية وحل مشاكل الغسيل والتجفيف</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>عن شركتنا</h2>
+        <div class="about-content">
+            <p>نحن متخصصون في صيانة وإصلاح جميع أنواع الأجهزة المنزلية بخبرة واحترافية عالية. فريقنا مدرب على أعلى مستويات الجودة ويستخدم قطع الغيار الأصلية.</p>
+            <ul class="features">
+                <li>✓ فنيون مدربون وذو خبرة</li>
+                <li>✓ قطع غيار أصلية مضمونة</li>
+                <li>✓ خدمة سريعة وموثوقة</li>
+                <li>✓ ضمان على جميع الإصلاحات</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>تواصل معنا</h2>
+        <div class="contact-content">
+            <div class="contact-methods">
+                <div class="contact-card">
+                    <h3>📞 رقم الهاتف</h3>
+                    <p><a href="tel:0542205500">0542205500</a></p>
+                    <p class="contact-desc">اتصل بنا مباشرة للاستفسار والحجز</p>
+                </div>
+                
+                <div class="contact-card">
+                    <h3>💬 واتساب</h3>
+                    <p><a href="https://wa.me/966542205500" target="_blank">0542205500</a></p>
+                    <p class="contact-desc">تواصل معنا عبر الواتساب</p>
+                </div>
+                
+                <div class="contact-card">
+                    <h3>⏰ ساعات العمل</h3>
+                    <p>من السبت إلى الخميس</p>
+                    <p>8:00 صباحاً - 10:00 مساءً</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="contact-form" id="contactForm">
+                <h3>نموذج الاتصال</h3>
+                <input type="text" placeholder="اسمك" required>
+                <input type="email" placeholder="بريدك الإلكتروني" required>
+                <input type="tel" placeholder="رقم هاتفك" required>
+                <select required>
+                    <option value="">اختر نوع الجهاز</option>
+                    <option value="ac">تكييف الهواء</option>
+                    <option value="fridge">الثلاجة</option>
+                    <option value="oven">الفرن</option>
+                    <option value="washer">غسالة الملابس</option>
+                </select>
+                <textarea placeholder="وصف المشكلة" rows="4" required></textarea>
+                <button type="submit" class="submit-btn">إرسال</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 صيانة الأجهزة المنزلية. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
